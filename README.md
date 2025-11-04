@@ -1,16 +1,41 @@
-# findra
+# 🗺️ Findra Map App
 
-A new Flutter project.
+**Findra** is a Flutter-based map application built using the **MapLibre** SDK — a free and open-source alternative to Google Maps.  
+This app helps users explore interactive maps, view locations, and use navigation features without requiring any paid APIs.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
+- Real-time map view with MapLibre
+- Location tracking and permissions
+- Zoom and navigation controls
+- Built entirely in Flutter
+- Works without Google API keys
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🧠 Tech Stack
+- **Framework:** Flutter  
+- **Language:** Dart  
+- **Map SDK:** MapLibre GL  
+- **IDE:** Android Studio / VS Code  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 💡 Future Plans
+- Add search and route navigation  
+- Integrate Google Maps (paid API) version  
+- Include markers and location details  
+
+---
+
+## 🔗 Repository
+[GitHub Repository](https://github.com/sharjeelhai/Findra-Map-App)
+
+---
+
+### 👨‍💻 Developer
+Developed by **Sharjeel Haider**
+
+---
+
