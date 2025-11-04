@@ -1,0 +1,46 @@
+name: findra
+description: A complete map application using MapLibre GL
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # MapLibre for maps
+  maplibre_gl: ^0.21.0
+  
+  # Location services
+  geolocator: ^12.0.0
+  
+  # Permissions
+  permission_handler: ^11.3.1
+  
+  # HTTP requests for geocoding
+  http: ^1.2.1
+  
+  # State management
+  provider: ^6.1.2
+  
+  # Icons
+  cupertino_icons: ^1.0.6
+  
+  # Date formatting
+  intl: ^0.19.0
+  
+  # NEW: Text-to-Speech for voice navigation
+  flutter_tts: ^4.0.2
+  
+  # NEW: Polyline for routes
+  flutter_polyline_points: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
